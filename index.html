@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ajinkya Patil | Portfolio</title>
+
+<style>
+
+/* ---------- GLOBAL ---------- */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fb;
+    color:#111;
+    line-height:1.6;
+}
+
+section{
+    padding:70px 10%;
+}
+
+h1{
+    font-size:52px;
+}
+
+h2{
+    font-size:34px;
+}
+
+h3{
+    font-size:22px;
+}
+
+p{
+    font-size:18px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#007bff;
+    color:#fff;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* ---------- NAVBAR ---------- */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:#ffffff;
+    position:sticky;
+    top:0;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav h2{
+    color:#007bff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    color:#111;
+    text-decoration:none;
+}
+
+/* ---------- HERO ---------- */
+.hero{
+    height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.hero-text{
+    max-width:500px;
+}
+
+.hero-text span{
+    color:#007bff;
+}
+
+.hero img{
+    width:280px;
+    border-radius:50%;
+    border:4px solid #007bff;
+}
+
+/* ---------- ABOUT ---------- */
+.about p{
+    max-width:700px;
+}
+
+/* ---------- SKILLS ---------- */
+.skills-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.skill{
+    background:#e3e8f0;
+    padding:15px 25px;
+    border-radius:25px;
+}
+
+/* ---------- PROJECTS ---------- */
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#ffffff;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+.card h3{
+    color:#007bff;
+}
+
+/* ---------- CONTACT ---------- */
+.contact a{
+    color:#007bff;
+    text-decoration:none;
+    display:block;
+    margin:8px 0;
+}
+
+/* ---------- FOOTER ---------- */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#ffffff;
+    margin-top:40px;
+    border-top:1px solid #ddd;
+    color:#555;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<h2>Ajinkya</h2>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div class="hero-text">
+<h1>Hi, I'm <span>Ajinkya Patil</span></h1>
+<h3>Engineering Student | Aspiring Developer</h3>
+<p>I build real-world projects and continuously improve my coding skills.</p>
+<br>
+<a href="#projects" class="btn">View Projects</a>
+</div>
+
+<img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" alt="profile">
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+<h2>About Me</h2>
+<p>
+I am a passionate engineering student who enjoys coding, problem solving, and creating real-world projects. 
+My goal is to become a skilled software developer.
+</p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="skills-container">
+<div class="skill">C Programming</div>
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">Python</div>
+<div class="skill">Arduino</div>
+<div class="skill">Problem Solving</div>
+<div class="skill">GitHub</div>
+<div class="skill">Communication</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+<h3>Object Counter Using IR Sensors</h3>
+<p>
+Built an object counting system using 2 IR sensors and IC 74192 on a breadboard. 
+Implemented up/down counting logic for counting.
+</p>
+</div>
+
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>
+Simple portfolio using HTML and CSS.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+<h2>Contact Me</h2>
+
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=ajinkyapatilaj07@gmail.com" target="_blank">📧 Email Me</a>
+<a href="https://www.linkedin.com/in/ajinkya-patil-75b609376/">🔗 LinkedIn</a>
+<a href="https://github.com/AjkDevX">💻 GitHub</a>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+© 2026 Ajinkya Patil | All Rights Reserved
+</footer>
+
+</body>
+</html>
